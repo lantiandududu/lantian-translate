@@ -35,6 +35,20 @@
 
 ---
 
+## 快速下载安装（推荐）
+
+前往 [GitHub Releases](https://github.com/lantiandududu/lantian-translate/releases) 下载最新版 `LantianTranslate-v1.0.0-macOS-arm64.zip`（适用于 Apple Silicon Mac，macOS 14.0+）：
+
+1. 解压后将 **`岚天翻译.app`** 拖进 **「应用程序」**（`/Applications`）文件夹。
+2. 由于免费开源个人作品未做 Apple 付费公证，首次打开前在终端执行一次清除下载隔离属性即可：
+
+```bash
+xattr -cr /Applications/岚天翻译.app
+open /Applications/岚天翻译.app
+```
+
+---
+
 ## 系统要求
 
 - **macOS 14.0 (Sonoma) 及以上**（推荐 Apple Silicon Mac）
@@ -73,7 +87,7 @@ chmod +x scripts/build_app.sh
 3. 组装标准应用包到 `dist/岚天翻译.app`；
 4. 自动检测本机有效的 `Apple Development` 证书进行签名（若无证书则自动使用本地 ad-hoc 签名），传入 `--install` 时自动安装到 `/Applications/岚天翻译.app`。
 
-> **仅打包不安装**（例如用于发布 GitHub Releases 压缩包）：直接运行 `./scripts/build_app.sh`，产物位于 `dist/岚天翻译.app`。
+> **仅打包公开分发包**（例如用于发布 GitHub Releases，使用干净 ad-hoc 签名、不附带任何个人开发证书信息）：运行 `./scripts/build_app.sh --adhoc`，产物位于 `dist/岚天翻译.app`。
 
 ### 4. 分发压缩包与首次打开说明（无 Apple 公证时）
 
