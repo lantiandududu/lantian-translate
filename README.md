@@ -48,7 +48,7 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/Nightlt7/lantian-translate.git
+git clone https://github.com/lantiandududu/lantian-translate.git
 cd lantian-translate
 ```
 
